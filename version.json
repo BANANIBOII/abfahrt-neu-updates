@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
+  "versionCode": 43,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 7: Verkehrsmittel-Filter pro Haltestelle",
+  "releaseNotes": "Schritt 8: Offline-Cache leeren",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "fe9869b82ee0233cb2a931747fcec3738e7c7d6c1587f01036a788579d3ff9c2"
+  "sha256": "3a10fc306a52e2f760e9da32a1d31b753330f26de86b4c70183bfd3a3d80d408"
 }
