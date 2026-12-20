@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 26: Startkarte in Haltestellen-Liste einbinden",
+  "releaseNotes": "Schritt 27: Fahrten-Speicher und Streifen in der App",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
