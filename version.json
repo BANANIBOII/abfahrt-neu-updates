@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "2.0.0",
-  "releaseNotes": "Workflow: sha256 der APK in version.json eintragen",
+  "releaseNotes": "Room-Schema version 11 vollständig in app/schemas aufnehmen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "b22523216d08446ac899ae4b75a9264b316087fe7b13e51565f6590fe552cc04"
+  "sha256": "90dc33019bb41a5b06210b20a9b6659aeb3a4adeb5e1666f52a0f2bef442b89b"
 }
