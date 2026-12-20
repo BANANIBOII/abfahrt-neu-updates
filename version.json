@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
+  "versionCode": 40,
   "versionName": "2.0.0",
-  "releaseNotes": "Pull-to-refresh und 30-s-Auto-Aktualisierung der Abfahrtsliste",
+  "releaseNotes": "Schritt 5: Import für Pulsanimation ergänzen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "f46022701958fbcb54333a8d591fe83336363ff551e106ade2c9d145b2b20521"
+  "sha256": "f6fc4a3613d838215eb0cdc634bed5f444c5d5abee72171f37d472e85e180d8c"
 }
