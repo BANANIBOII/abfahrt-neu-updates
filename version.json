@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
+  "versionCode": 27,
   "versionName": "2.0.0",
-  "releaseNotes": "Fahrt verfolgen: Ordner neu/ entfernen (Dateien liegen jetzt unter app/)",
+  "releaseNotes": "Gruppen-Widget: Fehlerzeile in Liste und feste Gruppen-ID beim Anlegen speichern",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
