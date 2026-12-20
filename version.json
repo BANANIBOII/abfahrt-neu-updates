@@ -1,7 +1,7 @@
 {
   "versionCode": 22,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 26: Startkarte mit Live-Fortschritt",
+  "releaseNotes": "Schritt 26: Startkarte in Haltestellen-Liste einbinden",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
