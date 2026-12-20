@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
+  "versionCode": 38,
   "versionName": "2.0.0",
-  "releaseNotes": "In meiner Nähe: nächste Haltestellen mit Entfernung",
+  "releaseNotes": "Beim Start: Haltestellenliste, zuletzt benutzt oder erste Haltestelle",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "8b86a1a2bd57f565fc0c0fc71068c2c2f01020be267f6563f3d9c667c9f90761"
+  "sha256": "4255ba7cae3d669e49447ab6dbd852388fedda799d1a3fcf8726f4e6ac0e107a"
 }
