@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
+  "versionCode": 36,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget: einstellbare Zeilenanzahl (1 bis 8) fuer Haltestellen- und Gruppen-Widget",
+  "releaseNotes": "Zuletzt gesucht: Verlauf unter der Suche (max. 4 Chips, Leeren)",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "974521cc8a2fc70c7b87832f4e31d94e498d211d5536ea884aae7efe4289b74a"
+  "sha256": "14147c0e63eb7d0b6f99aa8a7d212b70ca823eab2bb6c439e16d7678865331a7"
 }
