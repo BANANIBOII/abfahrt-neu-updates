@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "2.0.0",
-  "releaseNotes": "Room-Schema version 11 vollständig in app/schemas aufnehmen",
+  "releaseNotes": "Live-Suche, sichtbare Pfeile im Widget, Fahrt verfolgen mit Knopf und Fehlermeldung",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "90dc33019bb41a5b06210b20a9b6659aeb3a4adeb5e1666f52a0f2bef442b89b"
+  "sha256": "84bd2af054c0170c12e134ab74f8d4f74c9e2b52645e4838390177e4aee0b019"
 }
