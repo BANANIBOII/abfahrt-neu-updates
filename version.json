@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
+  "versionCode": 39,
   "versionName": "2.0.0",
-  "releaseNotes": "Beim Start: Haltestellenliste, zuletzt benutzt oder erste Haltestelle",
+  "releaseNotes": "Pull-to-refresh und 30-s-Auto-Aktualisierung der Abfahrtsliste",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "4255ba7cae3d669e49447ab6dbd852388fedda799d1a3fcf8726f4e6ac0e107a"
+  "sha256": "f46022701958fbcb54333a8d591fe83336363ff551e106ade2c9d145b2b20521"
 }
