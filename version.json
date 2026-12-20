@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "2.0.0",
-  "releaseNotes": "Live-Suche, sichtbare Pfeile im Widget, Fahrt verfolgen mit Knopf und Fehlermeldung",
+  "releaseNotes": "Widget: Filter in einer Zeile, Linienfarben, Filter nur für aktuelle Haltestelle",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "84bd2af054c0170c12e134ab74f8d4f74c9e2b52645e4838390177e4aee0b019"
+  "sha256": "92fdb772391fdfcab3aeea95ee13d4b6e6935e2c9b3c79ff09dd0b8fe732e247"
 }
