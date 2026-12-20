@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
+  "versionCode": 13,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 18: VAG-Linien-Badges und Trennlinien in Abfahrten",
+  "releaseNotes": "Schritt 19: GLASS-Karten, Glas-Pills und Kartenkanten",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
