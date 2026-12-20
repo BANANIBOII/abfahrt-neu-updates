@@ -1,7 +1,7 @@
 {
   "versionCode": 27,
   "versionName": "2.0.0",
-  "releaseNotes": "Gruppen-Widget: Fehlerzeile in Liste und feste Gruppen-ID beim Anlegen speichern",
+  "releaseNotes": "Gruppen-Widget: Umbenennen und Loeschen an feste Gruppen-ID melden",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
