@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
+  "versionCode": 46,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget-Fortschritt in 5 Stufen und rote Restzeit bei Verspätung",
+  "releaseNotes": "Widget-Schriftgröße und Gruppen-Aktualisierung wählbar",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "14647f57878a2985be626b5718abc84be3591a64836038e51eb1e4707e2fc777"
+  "sha256": "cc56b01a1aa6c19f83b80feee34c934d087e4122e97622055f92581f5c76f189"
 }
