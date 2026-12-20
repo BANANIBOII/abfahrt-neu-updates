@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
+  "versionCode": 34,
   "versionName": "2.0.0",
-  "releaseNotes": "Eigene Linienfarben in den Einstellungen (je Verkehrsmittel und je Linie)",
+  "releaseNotes": "Linienfarben: freie Farbauswahl mit Farbton-, Sättigungs- und Helligkeitsreglern sowie Hex-Wert-Eingabe",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "83d06dd8808a054759ed8bacc58178ab0bed895cec93219a852fe42091123427"
+  "sha256": "97749bf651c222eca8bb9205db899ce76e6e9ba0daa06aae8371c3141f1f7f8b"
 }
