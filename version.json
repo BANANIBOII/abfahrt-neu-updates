@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
+  "versionCode": 10,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 15: Import fuer widgetAgencyId ergaenzen",
+  "releaseNotes": "Schritt 16: Erinnern-Knopf und Benachrichtigungsziel",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
