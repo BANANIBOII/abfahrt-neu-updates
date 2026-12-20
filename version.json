@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0.0",
+  "releaseNotes": "Schritt 9a: Namenskonflikt bei keyAlias/keyPassword in Signierkonfiguration beheben",
+  "fileName": "abfahrtsmonitor.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
+}
