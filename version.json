@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
+  "versionCode": 42,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 6: Sperrbildschirm-Benachrichtigung mit Abfahrten",
+  "releaseNotes": "Schritt 7: Verkehrsmittel-Filter pro Haltestelle",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "9058f7758d9e019fbb692f777a1cd63bab9043daad2e1716eaee5d053560a685"
+  "sha256": "fe9869b82ee0233cb2a931747fcec3738e7c7d6c1587f01036a788579d3ff9c2"
 }
