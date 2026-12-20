@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
+  "versionCode": 41,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 5: Abfahrtsbalken und Pulsieren bei „fährt ein“",
+  "releaseNotes": "Schritt 6: Sperrbildschirm-Benachrichtigung mit Abfahrten",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "f6fc4a3613d838215eb0cdc634bed5f444c5d5abee72171f37d472e85e180d8c"
+  "sha256": "9058f7758d9e019fbb692f777a1cd63bab9043daad2e1716eaee5d053560a685"
 }
