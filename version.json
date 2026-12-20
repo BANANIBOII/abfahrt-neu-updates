@@ -1,7 +1,7 @@
 {
   "versionCode": 26,
   "versionName": "2.0.0",
-  "releaseNotes": "Startkarte: aktive Widgets im ViewModel, Gruppen-Widget-Aktualisierung behalten",
+  "releaseNotes": "FollowService im Manifest eintragen, Gruppen-Widget-Einträge behalten",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
