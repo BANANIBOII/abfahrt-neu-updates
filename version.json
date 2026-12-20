@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 22: Listenname im Haltestellenwechsel entschaerfen",
+  "releaseNotes": "Schritt 23: Textskalierung und Mindest-Trefferflaeche in den Design-Tokens",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
