@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 22: Listen-Einblendung, Skeleton und weicher Fortschritt",
+  "releaseNotes": "Schritt 22: Listenname im Haltestellenwechsel entschaerfen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
