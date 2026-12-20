@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 21: AMOLED-Einstellung speichern",
+  "releaseNotes": "Schritt 21: ColorScheme-Import in der Palette ergaenzen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
