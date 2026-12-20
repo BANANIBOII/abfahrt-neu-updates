@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
+  "versionCode": 29,
   "versionName": "2.0.0",
-  "releaseNotes": "Fahrt verfolgen: Manifest auf specialUse umstellen und Benachrichtigung loggen",
+  "releaseNotes": "Update: Meldung bei ungültigem Update anzeigen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
