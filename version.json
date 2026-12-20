@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
+  "versionCode": 45,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget-Fußweglogik: unerreichbare Abfahrten ausblenden, Hinweise anzeigen",
+  "releaseNotes": "Widget-Fortschritt in 5 Stufen und rote Restzeit bei Verspätung",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "a0fc816a46d69f8c18b8fb754b41dc95e3c9e7b079dfac2c945a091074484d5e"
+  "sha256": "14647f57878a2985be626b5718abc84be3591a64836038e51eb1e4707e2fc777"
 }
