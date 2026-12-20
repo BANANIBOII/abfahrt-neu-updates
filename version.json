@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
+  "versionCode": 7,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 12: Gruppenoberflaeche und Gruppenansicht ergaenzen",
+  "releaseNotes": "Schritt 13: Fussweg-Hinweis in Haltestellen- und Gruppenansicht ergaenzen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
