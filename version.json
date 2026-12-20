@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
+  "versionCode": 47,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget-Schriftgröße und Gruppen-Aktualisierung wählbar",
+  "releaseNotes": "Gruppen-Reihenfolge per Ziehen am Griff ändern",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "cc56b01a1aa6c19f83b80feee34c934d087e4122e97622055f92581f5c76f189"
+  "sha256": "0c0e63ac187b4a1515907040a419b295ef84606897ce82324cffc0ffa5ad1ef4"
 }
