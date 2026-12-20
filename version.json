@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 13: Fussweg-Hinweis in Haltestellen- und Gruppenansicht ergaenzen",
+  "releaseNotes": "Schritt 14: Suche, Dialoge und Menues in der Haltestellenliste zuruecknehmen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
