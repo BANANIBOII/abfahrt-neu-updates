@@ -1,7 +1,7 @@
 {
   "versionCode": 26,
   "versionName": "2.0.0",
-  "releaseNotes": "Manifest ohne abschließenden Zeilenumbruch wie lokal",
+  "releaseNotes": "Startkarten-Texte in strings_savedstops.xml korrigieren",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
