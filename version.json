@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
+  "versionCode": 35,
   "versionName": "2.0.0",
-  "releaseNotes": "Linienfarben: freie Farbauswahl mit Farbton-, Sättigungs- und Helligkeitsreglern sowie Hex-Wert-Eingabe",
+  "releaseNotes": "Widget: einstellbare Zeilenanzahl (1 bis 8) fuer Haltestellen- und Gruppen-Widget",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "97749bf651c222eca8bb9205db899ce76e6e9ba0daa06aae8371c3141f1f7f8b"
+  "sha256": "974521cc8a2fc70c7b87832f4e31d94e498d211d5536ea884aae7efe4289b74a"
 }
