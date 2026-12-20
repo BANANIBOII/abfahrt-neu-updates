@@ -1,7 +1,7 @@
 {
   "versionCode": 40,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 5: Import für Pulsanimation ergänzen",
+  "releaseNotes": "Schritt 5: Abfahrtsbalken und Pulsieren bei „fährt ein“",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
   "sha256": "f6fc4a3613d838215eb0cdc634bed5f444c5d5abee72171f37d472e85e180d8c"
