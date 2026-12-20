@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 20: BOARD-Zeiten und Linienbloecke in den Abfahrten",
+  "releaseNotes": "Schritt 21: AMOLED-Einstellung speichern",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
