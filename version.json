@@ -1,7 +1,7 @@
 {
   "versionCode": 20,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 24: Cache fuer letzte Abfahrten und Offline-Hinweis anlegen",
+  "releaseNotes": "Schritt 24: Cache-Repository in Containern und Loeschen anbinden",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
