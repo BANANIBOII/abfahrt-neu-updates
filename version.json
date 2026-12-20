@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 8: Offline-Cache leeren",
+  "releaseNotes": "Widget-Fußweglogik: unerreichbare Abfahrten ausblenden, Hinweise anzeigen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "3a10fc306a52e2f760e9da32a1d31b753330f26de86b4c70183bfd3a3d80d408"
+  "sha256": "a0fc816a46d69f8c18b8fb754b41dc95e3c9e7b079dfac2c945a091074484d5e"
 }
