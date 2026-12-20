@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "2.0.0",
-  "releaseNotes": "Schritt 10: Tippfehler in MyContent-Vorschau korrigieren",
+  "releaseNotes": "Schritt 11: Filterauswahl und Filteranwendung ergänzen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk"
 }
