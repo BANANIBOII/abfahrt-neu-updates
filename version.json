@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
+  "versionCode": 49,
   "versionName": "2.0.0",
-  "releaseNotes": "Sperrbildschirm: absolute Uhrzeiten; Cache und Erinnerungen nur bei geänderten Abfahrten",
+  "releaseNotes": "Widget-Balken waechst feiner und aktualisiert oefter",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "d0d59ff42e3716e264403077f311dbd974ea47db87cb1958a4023a7494ffa7c0"
+  "sha256": "278e77ef308c0395aef66c5b010e4714d4467e7d39fd3e066c2ad4115d251e8c"
 }
