@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
+  "versionCode": 57,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget: Pfeile schalten nur durch ausgewählte Haltestellen",
+  "releaseNotes": "Farbmodus und Widget-Design hinzufügen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "e94905cdf141810b54077003ae5c945ee5fdbcae1954744d28ca2e2555998f0e"
+  "sha256": "f89a5ea87b589607a5d973d664fa35d9ae0a689dbd6bddf5fc1f61f9a597af00"
 }
