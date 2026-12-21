@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
+  "versionCode": 52,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget zeigt Offline-Cache mit Stand-Fusszeile",
+  "releaseNotes": "Widget-Kopfzeile kompakt, Filterzeile nur bei aktivem Filter",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "caccdfa896aec9f1a0ca541b660a51b7be102efcc0b2050c6124ad1ae85d6a8f"
+  "sha256": "1c8ce7940fd4f617dd1f7c4df3b8c87d58dc1240b7a3e092244fe63ac2ea693c"
 }
