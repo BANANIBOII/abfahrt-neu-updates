@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
+  "versionCode": 51,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget: Tipp auf Flaeche und VAG-Zeilen oeffnet Abfahrten der Haltestelle",
+  "releaseNotes": "Widget zeigt Offline-Cache mit Stand-Fusszeile",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "27c03d35b53ba0c8f02be1562e9881e782c699fde8b14c9483cafb6e0efa38ae"
+  "sha256": "caccdfa896aec9f1a0ca541b660a51b7be102efcc0b2050c6124ad1ae85d6a8f"
 }
