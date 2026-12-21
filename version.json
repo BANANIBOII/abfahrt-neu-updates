@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
+  "versionCode": 58,
   "versionName": "2.0.0",
-  "releaseNotes": "Farbmodus und Widget-Design hinzufügen",
+  "releaseNotes": "",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "f89a5ea87b589607a5d973d664fa35d9ae0a689dbd6bddf5fc1f61f9a597af00"
+  "sha256": "54afb905dc512db69da95e1a50781824063a6c72a25c5c06bd76876efbaa10e3"
 }
