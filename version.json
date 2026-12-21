@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
+  "versionCode": 48,
   "versionName": "2.0.0",
-  "releaseNotes": "Gruppen-Reihenfolge per Ziehen am Griff ändern",
+  "releaseNotes": "Sperrbildschirm: absolute Uhrzeiten; Cache und Erinnerungen nur bei geänderten Abfahrten",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "0c0e63ac187b4a1515907040a419b295ef84606897ce82324cffc0ffa5ad1ef4"
+  "sha256": "d0d59ff42e3716e264403077f311dbd974ea47db87cb1958a4023a7494ffa7c0"
 }
