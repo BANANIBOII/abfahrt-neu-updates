@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
+  "versionCode": 55,
   "versionName": "2.0.0",
-  "releaseNotes": "Untere Leiste mit drei Reitern und Zurueck-Weg",
+  "releaseNotes": "Haltestellen als Karten mit Abfahrten, Gruppe, Pin und Fußweg",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "cddce9572906ac8d875eb48d4c9edd26de78ea85f8987fa531dfac19c00644e6"
+  "sha256": "f04db1733ad3180ec3e5e85507bd6401db18faf603beb1a2f852ae54ee95a954"
 }
