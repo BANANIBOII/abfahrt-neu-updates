@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
+  "versionCode": 56,
   "versionName": "2.0.0",
-  "releaseNotes": "Haltestellen als Karten mit Abfahrten, Gruppe, Pin und Fußweg",
+  "releaseNotes": "Widget: Pfeile schalten nur durch ausgewählte Haltestellen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "f04db1733ad3180ec3e5e85507bd6401db18faf603beb1a2f852ae54ee95a954"
+  "sha256": "e94905cdf141810b54077003ae5c945ee5fdbcae1954744d28ca2e2555998f0e"
 }
