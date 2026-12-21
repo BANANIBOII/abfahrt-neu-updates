@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
+  "versionCode": 50,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget-Balken waechst feiner und aktualisiert oefter",
+  "releaseNotes": "Widget: Tipp auf Flaeche und VAG-Zeilen oeffnet Abfahrten der Haltestelle",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "278e77ef308c0395aef66c5b010e4714d4467e7d39fd3e066c2ad4115d251e8c"
+  "sha256": "27c03d35b53ba0c8f02be1562e9881e782c699fde8b14c9483cafb6e0efa38ae"
 }
