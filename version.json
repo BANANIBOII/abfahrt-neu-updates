@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
+  "versionCode": 54,
   "versionName": "2.0.0",
-  "releaseNotes": "Gruppen-Seite oeffnet ueber feste Gruppen-ID",
+  "releaseNotes": "Untere Leiste mit drei Reitern und Zurueck-Weg",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "aba57dab48923bca78f68b6103e84a8f2b6ac214977fa661b8cc308b7e17e298"
+  "sha256": "cddce9572906ac8d875eb48d4c9edd26de78ea85f8987fa531dfac19c00644e6"
 }
