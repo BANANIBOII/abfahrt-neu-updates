@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
+  "versionCode": 53,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget-Kopfzeile kompakt, Filterzeile nur bei aktivem Filter",
+  "releaseNotes": "Gruppen-Seite oeffnet ueber feste Gruppen-ID",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "1c8ce7940fd4f617dd1f7c4df3b8c87d58dc1240b7a3e092244fe63ac2ea693c"
+  "sha256": "aba57dab48923bca78f68b6103e84a8f2b6ac214977fa661b8cc308b7e17e298"
 }
