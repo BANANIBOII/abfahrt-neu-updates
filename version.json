@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
+  "versionCode": 60,
   "versionName": "2.0.0",
-  "releaseNotes": "Widget: Abfahrtszeilen mit Verfolgungsstatus markieren",
+  "releaseNotes": "",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "3a8a1d2fec03a0bcc950e4c17cce419622bef136168fd77779ed1982801ffdc7"
+  "sha256": "68c90b7901ab2afbbfbd46f57d1344afd46d86c426272cf9f16b0c1f8262d26f"
 }
