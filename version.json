@@ -1,9 +1,8 @@
 {
-  "versionCode": 60,
+  "versionCode": 61,
   "versionName": "2.0.0",
-  "releaseNotes": "",
+  "releaseNotes": "CI: APK-Artifacts entfernen, kleine Artifacts nach 1 Tag loeschen",
   "fileName": "abfahrtsmonitor.apk",
   "downloadUrl": "https://raw.githubusercontent.com/BANANIBOII/abfahrt-neu-updates/main/abfahrtsmonitor.apk",
-  "sha256": "68c90b7901ab2afbbfbd46f57d1344afd46d86c426272cf9f16b0c1f8262d26f",
-  "sizeBytes": 11802260
+  "sha256": "9757bf1d00d961ca789bae23e2a04ab0cb07782fdc65c69e83a2cb18d9fe7298"
 }
